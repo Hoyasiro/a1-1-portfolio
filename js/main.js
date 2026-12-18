@@ -1,1 +1,1 @@
-document.querySelector("h1").textContent = "JS 연결 성공";
+// 기능은 다음 단계(인터랙션)부터 여기에 하나씩 더한다.
